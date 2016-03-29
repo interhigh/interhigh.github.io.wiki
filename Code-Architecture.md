@@ -3,8 +3,8 @@ This explains the overall structure of the IH website, and how to update the sit
 
 ### Architecture
  - The IH website is simply a static site (HTML/CSS/JS) running on top of Jekyll (a microblogging framework). Updating a page simply involves:
-   1) Editing an HTML/CSS file to display what you want it to.
-   2) Pushing the commit to the Git repository, hosted on Github.
+   - 1) Editing an HTML/CSS file to display what you want it to.
+   - 2) Pushing the commit to the Git repository, hosted on Github.
  - The only non-static portion is the IH signup form (button on the front page used to request IH at your church). This is the only code that lives separately from the Git repository (more below).
  - When a new commit is made to the repo, it will automatically be pulled and deployed live to `interhigh.org`.
  - The site is hosted on our GP servers. If you have questions regarding our servers, Steven Leung may know more, as he helped to set these servers up.
@@ -38,14 +38,14 @@ To edit the styling of the page, update the relevant CSS file. Styling files can
 ### Editing the IH signup form
  - The code for the IH signup form (button on the front page used to request IH at your church) is not found in the Git repository, but separately within Google Sheets. This code handles everything after the form is filled out and submitted to the server.
    - This code does the following:
-     1) Updates a Google Sheets form with the submitted information
-     2) Sends a notification email to a list of addresses (IH leads)
+     - 1) Updates a Google Sheets form with the submitted information
+     - 2) Sends a notification email to a list of addresses (IH leads)
    - This code can be updated by signing into the Interhigh Google Account (ask Dave for the account details). Then:
-     1) Go to `https://sheets.google.com`
-     2) Edit the `Interhigh Website Responses` spreadsheet
-     3) In the top menu, click Tools > Script Editor
-     4) Edit the code as necessary. Here, you can add or remove email addresses to the contact list, update the notification email, or change the general behavior of a form submission.
-     5) Once you save the code, you'll need to publish the latest version. Clicking `File > Manage versions` will show all of the revisions of the code.
-     6) In the menu, click `Publish > Deploy as web app`. Update the project version to the new version that you just created with your changes.
-     7) Click Update. That's it, the code should be deployed!
+     - 1) Go to `https://sheets.google.com`
+     - 2) Edit the `Interhigh Website Responses` spreadsheet
+     - 3) In the top menu, click Tools > Script Editor
+     - 4) Edit the code as necessary. Here, you can add or remove email addresses to the contact list, update the notification email, or change the general behavior of a form submission.
+     - 5) Once you save the code, you'll need to publish the latest version. Clicking `File > Manage versions` will show all of the revisions of the code.
+     - 6) In the menu, click `Publish > Deploy as web app`. Update the project version to the new version that you just created with your changes.
+     - 7) Click Update. That's it, the code should be deployed!
 
